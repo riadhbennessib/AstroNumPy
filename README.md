@@ -1,4 +1,4 @@
 
-New github page for astropyTUNISIA
+New github page for  AstroNumPy
 
-https://riadhbennessib.github.io/astropyTUNISIA/
+https://riadhbennessib.github.io/astronumpy/
